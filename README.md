@@ -9,7 +9,13 @@ I'm a non-coder in Indiana. I run a team of **16 Grok Bots**, each with its own 
 - **AI-search visibility.** AEO Push checks how AI answer engines describe a Carmel, Indiana steakhouse, and its site check caught the restaurant's website serving spam to search crawlers.
 - **Job pipeline.** Job Apply Carmel finds openings, tailors a resume and cover letter to each posting, and stages every application for my sign-off.
 - **Research and content.** Sourced research briefs, social content drafts and fact checks.
+- **TeeMates golf app.** T-Time writes the spec, section by section, for a local Indiana golf social app. It is a spec in progress, not a shipped app, and the next step is building it with Grok Build.
+- **CurbWell.** A side-business idea in early planning: a local trash-valet service that moves customers' garbage cans to the curb on pickup day and back afterward.
 - **Efficiency.** Script This Routine turns repeatable routines into scripts that stay silent when nothing changed, so the team spends its usage on real work.
+
+## A road trip planned by Grok Bot
+
+In early October 2026, my primary Grok Bot planned a family drive from Carmel, Indiana to Gilbert, Arizona: the route and overnight stops, hotel picks with live prices, food stops, weather checks and road-construction checks. It kept working live during the drive, including hands-free voice calls asking for cheaper hotels.
 
 ## Highlights
 
