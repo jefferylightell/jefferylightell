@@ -1,4 +1,4 @@
-# Hi, I'm Jeffrey Lightell
+# Hi, I'm Jeffery Lightell
 
 I'm a non-coder in Indiana. I run a team of **16 Grok Bots**, each with its own lane, that handle real parts of my life and my side businesses. I don't write code. I design the team: who owns what, how the bots hand work to each other, and which decisions always wait for my yes.
 
