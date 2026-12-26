@@ -12,6 +12,7 @@ I'm a non-coder in Indiana. I run a team of **16 Grok Bots**, each with its own 
 - **Who's Your Fore golf app.** T-Time writes the spec, section by section, for a local Indiana golf social app. The name is a golf play on words; the working name was TeeMates. It is a spec in progress, not a shipped app, and the next step is building it with Grok Build.
 - **CurbWell.** A side-business idea in early planning: a local trash-valet service that moves customers' garbage cans to the curb on pickup day and back afterward.
 - **Family history research.** The Family Tree bot researches my family history with professional genealogy standards, a written research log and free record sources, tracing lines back to the late 1800s in the Gulf South.
+- **Fantasy football.** Larry, the fantasy football bot, researches players, suggests waiver pickups and start/sit calls, and runs a daily 49ers news watch that stays silent unless something changes.
 - **Efficiency.** Script This Routine turns repeatable routines into scripts that stay silent when nothing changed, so the team spends its usage on real work.
 
 ## A road trip planned by Grok Bot
