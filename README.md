@@ -4,7 +4,7 @@ I'm a non-coder in Indiana. I run a team of **16 Grok Bots**, each with its own 
 
 ## What the bot team does
 
-- **Books and publishing.** Book Writer and Publisher took two rhyming children's picture books, written with my co-author, from manuscript to Amazon KDP, and build a marketing package for each one. A new three-book series, The Glen, is drafted with full art and not yet published. Drafts only; nothing is published without my OK.
+- **Books and publishing.** Book Writer and Publisher took two rhyming children's picture books, written with my co-author, from manuscript to Amazon KDP, and build a marketing package for each one. A new series, The Glen, has its first two books, *Bandit's Big Haul* and *Chip Shot and the Nutty Mix-Up*, published on Amazon KDP (Dec 26, 2026), with Book 3 in progress. Drafts only; nothing is published without my OK.
 - **Trading with an auditor.** Robyn trades a small brokerage account of about $90 under written rules, and a separate weekly audit grades her A to F on returns, risk discipline, win rate and rule-following.
 - **AI-search visibility.** AEO Push checks how AI answer engines describe a Carmel, Indiana steakhouse, and its site check caught the restaurant's website serving spam to search crawlers.
 - **Job pipeline.** Job Apply Carmel finds openings, tailors a resume and cover letter to each posting, and stages every application for my sign-off.
