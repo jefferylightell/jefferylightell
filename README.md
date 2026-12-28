@@ -14,6 +14,7 @@ I'm a non-coder in Indiana. I run a team of **16 Grok Bots**, each with its own 
 - **Family history research.** The Family Tree bot researches my family history with professional genealogy standards, a written research log and free record sources, tracing lines back to the late 1800s in the Gulf South.
 - **Fantasy football.** Larry, the fantasy football bot, researches players, suggests waiver pickups and start/sit calls, and runs a daily 49ers news watch that stays silent unless something changes.
 - **Vehicle lemon-law claim prep.** Turned a stack of 10 dealership repair-order PDFs into a verified, signable service history and formal notice draft in minutes—catching a duplicate PDF, an unattached repair order in the dealer history, and exact days-out-of-service math before anything was signed or sent.
+- **Restaurant staff scheduler.** Built a pure-formula Excel/Google Sheets scheduling workbook (nearly 2,000 live formulas, no macros) with 10-factor automatic staff ranking, deterministic tiebreaks, dynamic section sorting, and automatic conflict and open-shift gap alerts.
 - **Efficiency.** Script This Routine turns repeatable routines into scripts that stay silent when nothing changed, so the team spends its usage on real work.
 
 ## A road trip planned by Grok Bot
