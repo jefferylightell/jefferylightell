@@ -13,6 +13,7 @@ I'm a non-coder in Indiana. I run a team of **16 Grok Bots**, each with its own 
 - **CurbWell.** A side-business idea in early planning: a local trash-valet service that moves customers' garbage cans to the curb on pickup day and back afterward.
 - **Family history research.** The Family Tree bot researches my family history with professional genealogy standards, a written research log and free record sources, tracing lines back to the late 1800s in the Gulf South.
 - **Fantasy football.** Larry, the fantasy football bot, researches players, suggests waiver pickups and start/sit calls, and runs a daily 49ers news watch that stays silent unless something changes.
+- **Vehicle lemon-law claim prep.** Turned a stack of 10 dealership repair-order PDFs into a verified, signable service history and formal notice draft in minutes—catching a duplicate PDF, an unattached repair order in the dealer history, and exact days-out-of-service math before anything was signed or sent.
 - **Efficiency.** Script This Routine turns repeatable routines into scripts that stay silent when nothing changed, so the team spends its usage on real work.
 
 ## A road trip planned by Grok Bot
